@@ -23174,7 +23174,7 @@
         {
           "name": "LOG_STDOUT",
           "label": "LOG_STDOUT",
-          "default": "",
+          "default": "false",
           "description": "Set to `true` to log to stdout instead of file. [OPTIONAL]"
         }
       ],
